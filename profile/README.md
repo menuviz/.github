@@ -17,7 +17,7 @@ Repos are named after the domain they serve.
 
 | Repository | Serves | What it is |
 | --- | --- | --- |
-| [\_.menuviz.app](https://github.com/menuviz/_.menuviz.app) | `<brand>.menuviz.app` | The diner-facing menu app — every restaurant brand gets its camera-first 3D/AR menu on its own subdomain. Try the demo: [ouii.menuviz.app](https://ouii.menuviz.app). |
+| [\_.menuviz.app](https://github.com/menuviz/_.menuviz.app) | `<brand>.menuviz.app` | The diner-facing menu app — every restaurant brand gets its own subdomain with its own branding, landing page, and camera-first 3D/AR menu. Try the demos: [ouii.menuviz.app](https://ouii.menuviz.app) · [brim.menuviz.app](https://brim.menuviz.app). |
 | [menuviz.app](https://github.com/menuviz/menuviz.app) | [menuviz.app](https://menuviz.app) | The marketing site — one page, one goal: book a demo. |
 | [qr.menuviz.app](https://github.com/menuviz/qr.menuviz.app) | qr.menuviz.app | Beacon — dynamic QR redirects with scan analytics. Print codes first, point them anywhere later, without reprinting. |
 | admin.menuviz.app | admin.menuviz.app | The admin panel (private) — brands, branches, menus, and 3D model uploads, straight to the diners' menus. |
